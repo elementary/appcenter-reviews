@@ -1,5 +1,7 @@
 {
   "source": "https://github.com/ryonakano/louper.git",
   "commit": "c1bc169831005447bf164ae52aaf14587df98a7d",
-  "version": "3.0.2"
+  "version": "3.0.2",
+  "end-of-life": "Renamed application id",
+  "end-of-life-rebase": "io.github.ryonakano.louper"
 }
